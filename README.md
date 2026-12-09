@@ -66,7 +66,7 @@ Project/
    cp backend/.env.example backend/.env
    ```
    Key variables in `backend/.env`:
-   - `PORT=5000`
+   - `PORT=5001`
    - `CLIENT_URL=http://localhost:5173`
    - `SUPABASE_URL=https://<project-ref>.supabase.co`
    - `SUPABASE_SERVICE_ROLE_KEY=<service-role-key>`
@@ -77,7 +77,7 @@ Project/
    - `STORAGE_DIR=./storage/certificates`
 
 2. **Frontend environment variables**:
-   Copy `frontend/.env.example` to `frontend/.env` (optional for local dev since Vite proxies `/api` to `http://localhost:5000`):
+   Copy `frontend/.env.example` to `frontend/.env` (optional for local dev since Vite proxies `/api` to `http://localhost:5001`):
    ```bash
    cp frontend/.env.example frontend/.env
    ```
@@ -103,7 +103,7 @@ Project/
    ```bash
    npm run dev:backend
    ```
-   Backend runs at `http://localhost:5000`.
+   Backend runs at `http://localhost:5001`.
 
 5. **Start the Frontend** (Terminal 2):
    ```bash
